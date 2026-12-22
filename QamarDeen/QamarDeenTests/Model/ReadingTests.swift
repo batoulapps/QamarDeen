@@ -65,4 +65,18 @@ class ReadingTests: XCTestCase {
         XCTAssertEqual(reading.ayahCount, firstSurahAyahs + 8)
     }
     
+
+    func testAyahCountWithSameSurahAndEndAyahBeforeStartAyah() {
+        
+        let reading = createReading()
+        
+        reading.startSurah = 10
+        reading.startAyah = 25
+        
+        reading.endSurah = 10
+        reading.endAyah = 5
+        
+        XCTAssertEqual(reading.ayahCount, 0)
+    }
+    
 }
