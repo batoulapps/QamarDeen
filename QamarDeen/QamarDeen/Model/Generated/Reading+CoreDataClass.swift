@@ -24,7 +24,7 @@ extension Reading {
             let sSurah = startSurah?.intValue,
             let eAyah = endAyah?.intValue,
             let eSurah = endSurah?.intValue,
-            eSurah >= sSurah
+            eSurah > sSurah || (eSurah == sSurah && eAyah >= sAyah)
             else
         {
             return 0
